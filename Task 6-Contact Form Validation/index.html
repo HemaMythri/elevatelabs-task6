@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Contact Us</h1>
+
+    <form id="contactForm">
+
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+        <small id="nameError"></small>
+
+        <label for="email">Email</label>
+        <input type="text" id="email" placeholder="Enter your email">
+        <small id="emailError"></small>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Enter your message"></textarea>
+        <small id="messageError"></small>
+
+        <p id="counter">0 / 200</p>
+
+        <button type="submit">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+
+    </form>
+
+    <p id="successMessage"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
